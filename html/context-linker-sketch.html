@@ -85,7 +85,7 @@
         <div class="step"><span class="k">resolve</span><span class="d">symbols → paths via the index — <b style="color:var(--amber)">never scan</b></span></div>
         <div class="step"><span class="k">order</span><span class="d">stable prefix first: router → workspace → mirror (max L3 hits)</span></div>
         <div class="step"><span class="k">dedupe</span><span class="d">drop content the session already knows</span></div>
-        <div class="step"><span class="k">pin</span><span class="d">sha256 <b style="color:var(--amber)">fingerprint</b> of the sources — the loader refreshes only when a fingerprint changes (this is exactly what the librechat refresh check does)</span></div>
+        <div class="step"><span class="k">pin</span><span class="d">sha256 <b style="color:var(--amber)">fingerprint</b> of the sources — the loader refreshes only when a fingerprint changes (this is exactly what a global-loader refresh check does)</span></div>
         <div class="step"><span class="k">emit</span><span class="d">one minimal initial-context image</span></div>
       </div>
     </div>
@@ -100,7 +100,7 @@
 
   <div class="section">SEEDS ALREADY BUILT — THE MISSING PIECE IS SMALL</div>
   <div class="rows">
-    <div class="r"><span class="n">librechat system-prompt refresh</span><span class="d">the global loader — regenerates the initial context; its sha256 fingerprint detects drift, so refresh only when it changes</span><span class="tag tag-exists">exists</span></div>
+    <div class="r"><span class="n">global loader refresh</span><span class="d">the global loader — regenerates the initial context; its sha256 fingerprint detects drift, so refresh only when it changes (LibreChat's implementation was retired 2026-10-03)</span><span class="tag tag-missing">missing</span></div>
     <div class="r"><span class="n">mwp concat-context</span><span class="d">the project linker — cascade assembly</span><span class="tag tag-exists">exists</span></div>
     <div class="r"><span class="n">md-index · INDEX.md</span><span class="d">the symbol table</span><span class="tag tag-exists">exists</span></div>
     <div class="r"><span class="n">deterministic emit per project + invalidation triggers</span><span class="d">the boot-path output + when-to-recompile</span><span class="tag tag-missing">missing</span></div>
