@@ -50,7 +50,7 @@ page under "HTML artifacts". These never go through the gif pipeline.
 
 - Design contract: `docs/proposal.md` → `docs/index.md` (export chain §3,
   checks §4)
-- Status & stories: `roadmap/ROADMAP.md` + `roadmap/handoffs/`
+- Status & stories: `roadmap/ROADMAP.md` + `roadmap/followups/`
 - AI operating rules: `AGENTS.md` (loaded every session — read it first)
 - Read order for new work: current story card + latest hand-off → proposal §N →
   trace before abstracting → smallest coherent change → validate.

@@ -15,7 +15,7 @@ per diagram/mockup.
 |------|------|
 | Understand the pipeline | `README.md` |
 | Design contract & decisions | `docs/proposal.md` → `docs/index.md` |
-| What's done / what's next | `roadmap/ROADMAP.md` + newest `roadmap/handoffs/` |
+| What's done / what's next | `roadmap/ROADMAP.md` + newest `roadmap/followups/` |
 | Author a diagram | `src/diagrams/<name>/gen.ts` (TS generator → svg) |
 | Author a mockup | `src/mockups/<name>/Mockup.tsx` (React + library components, `useDemoClock`) |
 | Export + verification | `scripts/` (`svg-to-gif.mjs`, `mockup-to-video.mjs`, `check-*.mjs`) |
